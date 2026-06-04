@@ -1,0 +1,6 @@
+{
+  "name": "Quito Discovery",
+  "description": "Aplicación turística interactiva para la ciudad de Quito, Ecuador, con mapas, geolocalización, SQLite y multilingüe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
